@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.font-scale-sm {
+  font-size: 14px;
+}
+
+.font-scale-md {
+  font-size: 16px;
+}
+
+.font-scale-lg {
+  font-size: 18px;
+}
